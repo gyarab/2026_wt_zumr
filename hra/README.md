@@ -1,6 +1,6 @@
 # Název hry
 
-Autor: Jméno Příjmení
+Autor: Erik Zumr
 
 ## 1. Herní logika
 
