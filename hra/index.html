@@ -125,6 +125,7 @@
                 (playerChoice === 'Kámen' && computerChoice === 'Nůžky') ||
                 (playerChoice === 'Nůžky' && computerChoice === 'Papír') ||
                 (playerChoice === 'Papír' && computerChoice === 'Kámen')
+
             ) {
                 return 'Vyhrál jsi!';
             } else {
@@ -138,6 +139,10 @@
             const computerChoice = getComputerChoice();
             const winner = determineWinner(playerChoice, computerChoice);
             result.innerHTML = `Počítač vybral: ${computerChoice}. ${winner}`;
+            if (winner === 'Remíza!') {
+                gamePlayed = false;
+                setButtonsDisabled(false);
+            }
         }
         btnKamen.addEventListener('click', () => {
             const playerChoice = getPlayerChoice('Kámen');
